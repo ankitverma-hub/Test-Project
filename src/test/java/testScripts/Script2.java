@@ -7,7 +7,7 @@ import org.testng.annotations.Test;
 
 import design.Confirmationpage;
 import design.HomePage;
-import design.Summarypage;
+import design.Checkoutpage;
 import design.VarificationPage;
 import fileUtility.BaseClass;
 import fileUtility.ExcelFileUtility;
@@ -23,8 +23,8 @@ public class Script2 extends BaseClass{
 		String fn=e.readDataFromExcelSheet("sourcedata", 2, 7);
 		String ln=e.readDataFromExcelSheet("sourcedata", 2, 8);
 		int code=(int) e.readNumericDataFromExcelSheet("sourcedata", 2, 9);
-		Summarypage sm = new Summarypage(driver);
-		sm.summaryValidation(fn, ln, code);
+		Checkoutpage ch = new Checkoutpage(driver);
+		ch.checkout(fn, ln, code);
 		Confirmationpage c = new Confirmationpage(driver);
 		c.confirmationmsg();
 	}	

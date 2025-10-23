@@ -3,17 +3,17 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="testScripts.Script2">
+      <class name="testScripts.Script1">
         <methods>
           <include name="launchingBrowser"/>
           <include name="dbDisconnect"/>
-          <include name="customer2"/>
+          <include name="customer1"/>
           <include name="dBconnection"/>
           <include name="login"/>
           <include name="closeBrowser"/>
           <include name="logout"/>
         </methods>
-      </class> <!-- testScripts.Script2 -->
+      </class> <!-- testScripts.Script1 -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

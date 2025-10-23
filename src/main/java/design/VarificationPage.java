@@ -7,6 +7,7 @@ import org.apache.poi.EncryptedDocumentException;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
+import org.testng.Assert;
 import org.testng.Reporter;
 
 import fileUtility.BaseClass;
@@ -28,12 +29,7 @@ public class VarificationPage extends BaseClass {
 		List<WebElement> allproduct = driver.findElements(By.xpath("//div[@data-test='inventory-item-name']"));
 		int count=allproduct.size();
 		int product = (int)e.readNumericDataFromExcelSheet("sourcedata", 1, 4);
-		
-		if(count==product) {
-		   Reporter.log("Login-succesfull",true);
-		}
-		else {
-			Reporter.log("Login-Failed",true);
-		}
+		Assert.assertEquals(count, product,"Login-Failed");
+		Reporter.log("Login-succesfull",true);
 	}
 }

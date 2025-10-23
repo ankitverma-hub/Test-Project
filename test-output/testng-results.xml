@@ -14,7 +14,7 @@
       <![CDATA[item-Validated]]>
     </line>
     <line>
-      <![CDATA[Summary,Validation-successful]]>
+      <![CDATA[Order-Summary Varification Succeseful]]>
     </line>
     <line>
       <![CDATA[Thank you for your order!]]>
@@ -29,30 +29,30 @@
       <![CDATA[Database-Disconnected]]>
     </line>
   </reporter-output>
-  <suite started-at="2025-10-22T22:30:05 IST" name="Default suite" finished-at="2025-10-22T22:30:20 IST" duration-ms="15134">
+  <suite started-at="2025-10-23T22:06:54 IST" name="Default suite" finished-at="2025-10-23T22:07:13 IST" duration-ms="19582">
     <groups>
     </groups>
-    <test started-at="2025-10-22T22:30:05 IST" name="Default test" finished-at="2025-10-22T22:30:20 IST" duration-ms="15134">
-      <class name="testScripts.Script2">
-        <test-method is-config="true" signature="dBconnection()[pri:0, instance:testScripts.Script2@5b94b04d]" started-at="2025-10-22T22:30:05 IST" name="dBconnection" finished-at="2025-10-22T22:30:05 IST" duration-ms="22" status="PASS">
+    <test started-at="2025-10-23T22:06:54 IST" name="Default test" finished-at="2025-10-23T22:07:13 IST" duration-ms="19582">
+      <class name="testScripts.Script1">
+        <test-method is-config="true" signature="dBconnection()[pri:0, instance:testScripts.Script1@5b94b04d]" started-at="2025-10-23T22:06:54 IST" name="dBconnection" finished-at="2025-10-23T22:06:54 IST" duration-ms="35" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[Database is connected]]>
             </line>
           </reporter-output>
         </test-method> <!-- dBconnection -->
-        <test-method is-config="true" signature="launchingBrowser()[pri:0, instance:testScripts.Script2@5b94b04d]" started-at="2025-10-22T22:30:05 IST" name="launchingBrowser" finished-at="2025-10-22T22:30:09 IST" duration-ms="4691" status="PASS">
+        <test-method is-config="true" signature="launchingBrowser()[pri:0, instance:testScripts.Script1@5b94b04d]" started-at="2025-10-23T22:06:54 IST" name="launchingBrowser" finished-at="2025-10-23T22:06:59 IST" duration-ms="4841" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[Browser-launched]]>
             </line>
           </reporter-output>
         </test-method> <!-- launchingBrowser -->
-        <test-method is-config="true" signature="login()[pri:0, instance:testScripts.Script2@5b94b04d]" started-at="2025-10-22T22:30:09 IST" name="login" finished-at="2025-10-22T22:30:10 IST" duration-ms="569" status="PASS">
+        <test-method is-config="true" signature="login()[pri:0, instance:testScripts.Script1@5b94b04d]" started-at="2025-10-23T22:06:59 IST" name="login" finished-at="2025-10-23T22:07:05 IST" duration-ms="5796" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- login -->
-        <test-method signature="customer2()[pri:0, instance:testScripts.Script2@5b94b04d]" started-at="2025-10-22T22:30:10 IST" name="customer2" finished-at="2025-10-22T22:30:19 IST" duration-ms="9211" status="PASS">
+        <test-method signature="customer1()[pri:0, instance:testScripts.Script1@5b94b04d]" started-at="2025-10-23T22:07:05 IST" name="customer1" finished-at="2025-10-23T22:07:13 IST" duration-ms="8165" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[Login-succesfull]]>
@@ -61,35 +61,35 @@
               <![CDATA[item-Validated]]>
             </line>
             <line>
-              <![CDATA[Summary,Validation-successful]]>
+              <![CDATA[Order-Summary Varification Succeseful]]>
             </line>
             <line>
               <![CDATA[Thank you for your order!]]>
             </line>
           </reporter-output>
-        </test-method> <!-- customer2 -->
-        <test-method is-config="true" signature="logout()[pri:0, instance:testScripts.Script2@5b94b04d]" started-at="2025-10-22T22:30:19 IST" name="logout" finished-at="2025-10-22T22:30:19 IST" duration-ms="281" status="PASS">
+        </test-method> <!-- customer1 -->
+        <test-method is-config="true" signature="logout()[pri:0, instance:testScripts.Script1@5b94b04d]" started-at="2025-10-23T22:07:13 IST" name="logout" finished-at="2025-10-23T22:07:13 IST" duration-ms="346" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[Logout-successfull]]>
             </line>
           </reporter-output>
         </test-method> <!-- logout -->
-        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:testScripts.Script2@5b94b04d]" started-at="2025-10-22T22:30:19 IST" name="closeBrowser" finished-at="2025-10-22T22:30:20 IST" duration-ms="321" status="PASS">
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:testScripts.Script1@5b94b04d]" started-at="2025-10-23T22:07:13 IST" name="closeBrowser" finished-at="2025-10-23T22:07:13 IST" duration-ms="346" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[Browser-closed]]>
             </line>
           </reporter-output>
         </test-method> <!-- closeBrowser -->
-        <test-method is-config="true" signature="dbDisconnect()[pri:0, instance:testScripts.Script2@5b94b04d]" started-at="2025-10-22T22:30:20 IST" name="dbDisconnect" finished-at="2025-10-22T22:30:20 IST" duration-ms="0" status="PASS">
+        <test-method is-config="true" signature="dbDisconnect()[pri:0, instance:testScripts.Script1@5b94b04d]" started-at="2025-10-23T22:07:13 IST" name="dbDisconnect" finished-at="2025-10-23T22:07:13 IST" duration-ms="0" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[Database-Disconnected]]>
             </line>
           </reporter-output>
         </test-method> <!-- dbDisconnect -->
-      </class> <!-- testScripts.Script2 -->
+      </class> <!-- testScripts.Script1 -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>

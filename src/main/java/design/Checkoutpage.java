@@ -1,22 +1,18 @@
 package design;
 
 import java.io.IOException;
-import java.util.List;
 
 import org.apache.poi.EncryptedDocumentException;
-import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.PageFactory;
-import org.testng.Reporter;
 
 import fileUtility.BaseClass;
-import fileUtility.ExcelFileUtility;
 
-public class Summarypage extends BaseClass {
+public class Checkoutpage extends BaseClass {
 	
-	public Summarypage(WebDriver driver){
+	public Checkoutpage(WebDriver driver){
 		this.driver=driver;
 		PageFactory.initElements(driver, this);
 	}
@@ -34,7 +30,7 @@ public class Summarypage extends BaseClass {
 	
 	@FindBy(id = "continue")
 	private WebElement continuebtn;
-
+	
 	
 	public WebElement getCheckoutbtn() {
 		return checkoutbtn;
@@ -66,8 +62,7 @@ public class Summarypage extends BaseClass {
 	 * @throws IOException
 	 * @throws InterruptedException
 	 */
-	public void summaryValidation(String fn,String ln,int code) throws EncryptedDocumentException, IOException, InterruptedException {
-		ExcelFileUtility e = new ExcelFileUtility();
+	public void checkout(String fn,String ln,int code) throws EncryptedDocumentException, IOException, InterruptedException {
 		getCheckoutbtn().click();
 		Thread.sleep(1000);
 		getFntextfield().sendKeys(fn);
@@ -76,15 +71,7 @@ public class Summarypage extends BaseClass {
 		Thread.sleep(1000);
 		getCodetextfield().sendKeys(String.valueOf(code));
 		getContinuebtn().click();
-		int itoms = (int)e.readNumericDataFromExcelSheet("sourcedata", 1, 5);
-		List<WebElement> numberOfaddedItom = driver.findElements(By.xpath("//div[@class='inventory_item_name']"));
-		int count=numberOfaddedItom.size();
-		if(count==itoms) {
-			Reporter.log("Summary,Validation-successful",true);
-		}
-		else {
-			Reporter.log("Summary,Validation-failed",true);
-		}
-		Thread.sleep(1000);
+		SummaryValidation sm = new SummaryValidation(driver);
+		sm.itemsummarypage();
 	}
 }
