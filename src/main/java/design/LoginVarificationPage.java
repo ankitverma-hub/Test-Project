@@ -13,9 +13,9 @@ import org.testng.Reporter;
 import fileUtility.BaseClass;
 import fileUtility.ExcelFileUtility;
 
-public class VarificationPage extends BaseClass {
+public class LoginVarificationPage extends BaseClass {
 	
-	public VarificationPage(WebDriver driver){
+	public LoginVarificationPage(WebDriver driver){
 		this.driver=driver;
 	}
 	

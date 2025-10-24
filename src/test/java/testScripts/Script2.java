@@ -8,14 +8,14 @@ import org.testng.annotations.Test;
 import design.Confirmationpage;
 import design.HomePage;
 import design.Checkoutpage;
-import design.VarificationPage;
+import design.LoginVarificationPage;
 import fileUtility.BaseClass;
 import fileUtility.ExcelFileUtility;
 
 public class Script2 extends BaseClass{
 	@Test
 	public void customer2() throws EncryptedDocumentException, IOException, InterruptedException {
-		VarificationPage v = new VarificationPage(driver);
+		LoginVarificationPage v = new LoginVarificationPage(driver);
 		v.loginVarification();
 		ExcelFileUtility e = new ExcelFileUtility();
 		HomePage h = new HomePage(driver);

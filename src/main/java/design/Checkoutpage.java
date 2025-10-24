@@ -16,6 +16,7 @@ public class Checkoutpage extends BaseClass {
 		this.driver=driver;
 		PageFactory.initElements(driver, this);
 	}
+	
 	@FindBy(id = "checkout")
 	private WebElement checkoutbtn;
 	
@@ -31,7 +32,7 @@ public class Checkoutpage extends BaseClass {
 	@FindBy(id = "continue")
 	private WebElement continuebtn;
 	
-	
+
 	public WebElement getCheckoutbtn() {
 		return checkoutbtn;
 	}
@@ -53,15 +54,7 @@ public class Checkoutpage extends BaseClass {
 	}
 	
 	//Business logic
-	/**
-	 * This method is designed for Summary-Verification
-	 * @param fn
-	 * @param ln
-	 * @param code
-	 * @throws EncryptedDocumentException
-	 * @throws IOException
-	 * @throws InterruptedException
-	 */
+	
 	public void checkout(String fn,String ln,int code) throws EncryptedDocumentException, IOException, InterruptedException {
 		getCheckoutbtn().click();
 		Thread.sleep(1000);

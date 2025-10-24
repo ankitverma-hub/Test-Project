@@ -29,11 +29,7 @@ public class CartValidation extends BaseClass {
 			return item1;
 		}
 	
-	/**
-	 * This method is used to validate Items from cart
-	 * @throws EncryptedDocumentException
-	 * @throws IOException
-	 */
+		// Business Logic
 		public void addToCartVerification() throws EncryptedDocumentException, IOException {
 		ExcelFileUtility e=new ExcelFileUtility();
 		int count = item1.size();
